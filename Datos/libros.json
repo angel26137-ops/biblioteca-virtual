@@ -1,0 +1,48 @@
+
+[
+    {
+        "titulo": "Algebra",
+        "autor": "Autor de ejemplo",
+        "categoria": "Matemáticas",
+        "descripcion": "Material introductorio para comprender las operaciones algebraicas, expresiones y ecuaciones básicas.",
+        "portada": "recursos/portadas/algebra.jpg",
+        "archivos": [
+            {
+                "tipo": "PDF",
+                "ruta": "recursos/libros/algebra-basica.pdf"
+            },
+            {
+                "tipo": "DOCX",
+                "ruta": "recursos/libros/algebra-basica.docx"
+            },
+            {
+                "tipo": "PPTX",
+                "ruta": "recursos/libros/algebra-basica.pptx"
+            }
+        ]
+    },
+    {
+        "titulo": "Introducción a la informática",
+        "autor": "Autor de ejemplo",
+        "categoria": "Informática",
+        "descripcion": "Material educativo para conocer los fundamentos de la informática y el uso de las herramientas digitales.",
+        "portada": "recursos/portadas/informatica.jpg",
+        "archivos": []
+    },
+    {
+        "titulo": "El mundo de la lectura",
+        "autor": "Autor de ejemplo",
+        "categoria": "Literatura",
+        "descripcion": "Un acercamiento al mundo de la lectura y la importancia de los libros en el aprendizaje.",
+        "portada": "recursos/portadas/literatura.jpg",
+        "archivos": []
+    },
+    {
+        "titulo": "Ciencia para todos",
+        "autor": "Autor de ejemplo",
+        "categoria": "Ciencias",
+        "descripcion": "Material introductorio para descubrir diferentes conocimientos del área de las ciencias.",
+        "portada": "recursos/portadas/cienciaparatodos.jpg",
+        "archivos": []
+    }
+]

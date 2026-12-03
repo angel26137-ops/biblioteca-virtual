@@ -1,0 +1,433 @@
+
+/* ==========================================
+   EL RINCÓN DEL SABER
+   BIBLIOTECA VIRTUAL ESCOLAR
+========================================== */
+
+/* DISEÑO GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f1ea;
+    color: #263238;
+}
+
+/* ==========================================
+   ENCABEZADO Y NAVEGACIÓN
+========================================== */
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 30px;
+    background-color: #193D36;
+    color: white;
+}
+
+.logo-biblioteca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-biblioteca span {
+    font-size: 30px;
+}
+
+.logo-biblioteca h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.navegacion {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.navegacion a:hover {
+    color: #E5D6AC;
+}
+
+/* ==========================================
+   CONTENIDO PRINCIPAL
+========================================== */
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+/* ==========================================
+   PRESENTACIÓN PRINCIPAL
+========================================== */
+
+.bienvenida {
+    background: linear-gradient(
+        120deg,
+        #193D36,
+        #326B59
+    );
+
+    color: white;
+    padding: 65px 40px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.contenido-bienvenida {
+    max-width: 700px;
+}
+
+.subtitulo-bienvenida {
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #D9C99B;
+}
+
+.bienvenida h1 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.bienvenida p {
+    line-height: 1.7;
+}
+
+.boton-explorar {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #E5D6AC;
+    color: #193D36;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.boton-explorar:hover {
+    background-color: #F2E8CE;
+}
+
+/* ==========================================
+   BUSCADOR
+========================================== */
+
+#buscador {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    border: 1px solid #b8c5bd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+#buscador:focus {
+    border-color: #326B59;
+    box-shadow: 0 0 0 3px #326B5920;
+}
+
+/* ==========================================
+   CATEGORÍAS
+========================================== */
+
+.menu-categorias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.boton-categoria {
+    padding: 9px 16px;
+    border: 1px solid #326B59;
+    border-radius: 20px;
+    background-color: white;
+    color: #326B59;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.boton-categoria:hover {
+    background-color: #E4EEE9;
+}
+
+.boton-categoria.activa {
+    background-color: #245C4F;
+    color: white;
+}
+
+/* ==========================================
+   CATÁLOGO
+========================================== */
+
+.contenedor-libros {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(230px, 1fr)
+    );
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.tarjeta-libro {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta-libro:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.14);
+}
+
+/* ==========================================
+   PORTADAS
+========================================== */
+
+.imagen-portada {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    display: block;
+    background-color: #f4f1ea;
+    border-radius: 6px;
+}
+
+.imagen-no-disponible {
+    min-height: 180px;
+    padding: 20px;
+    object-fit: contain;
+    background-color: #e8e5dc;
+}
+
+/* ==========================================
+   INFORMACIÓN DEL LIBRO
+========================================== */
+
+.informacion-libro {
+    padding: 5px 0;
+}
+
+.informacion-libro h3 {
+    color: #193D36;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.informacion-libro p {
+    color: #555;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.descripcion-libro {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+/* ==========================================
+   BOTONES DE ARCHIVOS
+========================================== */
+
+.grupo-archivo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.boton-libro {
+    display: block;
+    width: 100%;
+    padding: 10px 5px;
+    border: none;
+    border-radius: 6px;
+    background-color: #245C4F;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background 0.2s;
+}
+
+.boton-libro:hover {
+    background-color: #193D36;
+}
+
+/* ==========================================
+   RESULTADOS
+========================================== */
+
+#mensaje-resultados {
+    color: #555;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* ==========================================
+   LECTOR DE DOCUMENTOS
+========================================== */
+
+#lector-libro {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+#lector-libro[hidden] {
+    display: none;
+}
+
+#lector-libro h2 {
+    color: #193D36;
+}
+
+#cerrar-lector {
+    padding: 11px 18px;
+    margin-bottom: 20px;
+    background-color: #245C4F;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#cerrar-lector:hover {
+    background-color: #193D36;
+}
+
+#visor-pdf {
+    display: block;
+    width: 100%;
+    height: 650px;
+    border: none;
+    background-color: #f4f1ea;
+}
+
+/* ==========================================
+   ACERCA DE
+========================================== */
+
+#acerca {
+    background-color: #EAF0EC;
+    padding: 45px 35px;
+    margin-top: 45px;
+}
+
+.contenido-acerca {
+    max-width: 850px;
+    margin: auto;
+}
+
+#acerca h2 {
+    color: #193D36;
+    margin-bottom: 20px;
+}
+
+#acerca h3 {
+    color: #326B59;
+    margin-top: 25px;
+}
+
+#acerca p {
+    color: #555;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* ==========================================
+   DISEÑO RESPONSIVO
+========================================== */
+
+@media (max-width: 600px) {
+
+    .encabezado {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .navegacion {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .bienvenida {
+        padding: 40px 22px;
+    }
+
+    .bienvenida h1 {
+        font-size: 27px;
+    }
+
+    .contenedor-libros {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta-libro {
+        width: 100%;
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .grupo-archivo .boton-libro {
+        font-size: 11px;
+    }
+
+    #acerca {
+        padding: 25px 20px;
+    }
+
+    #visor-pdf {
+        height: 450px;
+    }
+}
