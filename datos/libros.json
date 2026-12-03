@@ -42,7 +42,7 @@
         "autor": "Autor de ejemplo",
         "categoria": "Ciencias",
         "descripcion": "Material introductorio para descubrir diferentes conocimientos del área de las ciencias.",
-        "portada": "recursos/portadas/cienciaparatodos.jpg",
+        "portada": "<img src="./img/cienciaparatodos.jpg">
         "archivos": []
     }
 ]
